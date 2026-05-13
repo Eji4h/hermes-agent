@@ -49,6 +49,7 @@ const sidebars: SidebarsConfig = {
           items: [
             'user-guide/features/tools',
             'user-guide/features/skills',
+            'user-guide/features/lsp',
             'user-guide/features/curator',
             'user-guide/features/memory',
             'user-guide/features/memory-providers',
@@ -68,6 +69,7 @@ const sidebars: SidebarsConfig = {
             'user-guide/features/delegation',
             'user-guide/features/kanban',
             'user-guide/features/kanban-tutorial',
+            'user-guide/features/kanban-worker-lanes',
             'user-guide/features/goals',
             'user-guide/features/code-execution',
             'user-guide/features/hooks',
